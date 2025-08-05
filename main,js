@@ -1,0 +1,42 @@
+// Variabel dan Tipe Data
+const name = "Dimas";
+let age = 25;
+const isActive = true;
+const hobbies = ["ngoding", "airdrop", "ngopi"];
+
+// Function
+function sayHello(user) {
+    return `Halo, ${user}!`;
+}
+console.log(sayHello(name));
+
+// Object
+const user = {
+    name: "Dimas",
+    age: 25,
+    status: "aktif"
+};
+console.log(user.age);
+
+// Loop dan Array Method
+hobbies.forEach((hobby, i) => {
+    console.log(`Hobi ke-${i + 1}: ${hobby}`);
+});
+
+const numbers = [1, 2, 3, 4, 5];
+const doubled = numbers.map(n => n * 2);
+console.log("Doubled:", doubled);
+
+// Kondisi
+if (age > 18) {
+    console.log("Dewasa");
+} else {
+    console.log("Masih muda");
+}
+
+// JSON
+const jsonData = JSON.stringify(user);
+console.log("JSON:", jsonData);
+
+const parsed = JSON.parse(jsonData);
+console.log("Parsed:", parsed);
